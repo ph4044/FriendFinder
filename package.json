@@ -20,6 +20,6 @@
   "homepage": "https://github.com/ph4044/FriendFinder#readme",
   "dependencies": {
     "core-util-is": "^1.0.2",
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   }
 }
